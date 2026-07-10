@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nvbar.com</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            /* background-color: rgb(0, 0, 0); */
+            background-image: url(sky.jpg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        .box {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 15px 25px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            /* background: #c6000014; */
+            background-color: rgb(255, 255, 255);
+            backdrop-filter: blur(12px);
+
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 10px;
+
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+
+
+        }
+
+        span {
+            padding: 5px;
+        }
+
+        .box ul {
+            display: flex;
+            list-style: none;
+            padding: 5px;
+            gap: 32px;
+            /* gap: clamp(1rem, 3vw, 2.5rem); */
+
+        }
+
+        @media (max-width : 768px) {
+            .box ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .box {
+
+                width: 95%;
+                padding: 15px;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <span>❤️ Forever us</span>
+        <ul>
+            <li>Home</li>
+            <li>Memories</li>
+            <li>Gallery</li>
+            <li>Letter</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+</body>
+
+</html>
